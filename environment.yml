@@ -1,0 +1,10 @@
+name: sm_data
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - matplotlib==3.8.4
+  - numpy==1.25.2
+  - pandas==2.2.2
+  - python=3.10.14
+  - conda-forge::tqdm==4.67.0
