@@ -5,17 +5,31 @@
 - Markus Kreft, Chair of Information Management, ETH Zurich: <mkreft@ethz.ch>
 
 
-This repository contains the Python code for the [paper](XXX) (link to be added):
+This repository contains the Python code for the paper:
 
-> *K. Kaiser, M. Kreft, M. González Vayá  and G. Hug, "Dataset on residential electricity load profiles in Switzerland".*
+> *K. Kaiser, M. Kreft, M. González Vayá, and G. Hug, “Dataset on residential electricity load profiles in Switzerland,” 2026.*
 
+It is accessible as a preprint on arXiv: https://arxiv.org/abs/2607.19294
+
+If you make use of code in this repository, please reference the following citation:
+```bibtex
+@misc{kaiser2026dataset,
+      title={Dataset on residential electricity load profiles in Switzerland}, 
+      author={Katharina Kaiser and Markus Kreft and Marina González Vayá and Gabriela Hug},
+      year={2026},
+      eprint={2607.19294},
+      archivePrefix={arXiv},
+      primaryClass={eess.SY},
+      url={https://arxiv.org/abs/2607.19294}, 
+}
+```
 
 ---
 ## Data
 
-The dataset itself is available on Zenodo: [https://doi.org/10.5281/zenodo.21398768](https://doi.org/10.5281/zenodo.21398768)
+The dataset itself is available on Zenodo: https://doi.org/10.5281/zenodo.21398768
 
-For a detailed description of the dataset, please refer to the data description paper: (link to be added)
+For a detailed description of the dataset, please refer to the data description paper: https://arxiv.org/abs/2607.19294
 
 To combine the smart meter data with weather data, as performed in `daily_energy_and_weather.py`, you will additionally need to download weather data from MeteoSwiss.
 Details are provided in the function description of `load_weather_data` in `data_loader.py`.
